@@ -1,0 +1,16 @@
+{
+  "unique_id": "1301922",
+  "id": 60058,
+  "id_type": "college",
+  "rag_tag": "COURSES,PLACEMENT",
+  "finetuned_status": "yes",
+  "finetuned_reason": "The introduction of the M.B.A. (Food and Agri Business Management) programme",
+  "finetuned_tags": [
+    "whats-new",
+    "course"
+  ],
+  "rag_change": {
+    "COURSES": "M.B.A. (Food and Agri Business Management)",
+    "PLACEMENT": "FABM INTERIM PLACEMENT OVERVIEW 2026: Highest Package 0 LPA, Average Package 0 LPA"
+  }
+}
